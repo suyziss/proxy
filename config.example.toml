@@ -1,0 +1,6 @@
+# Copy to $HOME/.config/suyziss-proxy/config.toml.
+# Generate a valid FakeTLS secret with:
+#   mtg generate-secret --hex your.own.domain
+# Do not commit your real secret.
+secret = "REPLACE_WITH_MTG_GENERATED_FAKETLS_SECRET"
+bind-to = "0.0.0.0:8443"
