@@ -1,0 +1,12 @@
+# Private configuration and secrets
+config.toml
+config.yaml
+*.secret
+.env
+
+# Runtime state
+*.log
+*.pid
+*.sock
+.local/
+data/
